@@ -1,6 +1,7 @@
 package com.example.idroid.ui
 
 import android.graphics.drawable.Drawable
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -44,6 +45,7 @@ fun GlassCard(
     )
 }
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun RealAppIcon(
     drawable: Drawable,
